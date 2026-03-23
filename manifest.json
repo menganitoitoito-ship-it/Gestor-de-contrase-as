@@ -1,0 +1,32 @@
+{
+  "name": "VaultX \u2014 Gestor de Contrase\u00f1as",
+  "short_name": "VaultX",
+  "description": "Gestor de contrase\u00f1as local con cifrado AES-256. Sin servidores, sin cloud.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a0a0f",
+  "theme_color": "#00ff88",
+  "lang": "es",
+  "categories": [
+    "productivity",
+    "utilities",
+    "security"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "prefer_related_applications": false
+}
